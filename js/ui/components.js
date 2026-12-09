@@ -1,0 +1,3 @@
+/* Componentes de interfaz reutilizables: aviso (toast) y ventana de confirmación (modal). */
+function toast(t){const d=document.createElement('div');d.className='toast';d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),2400)}
+function modal(h,ok,okTxt,red){const m=document.createElement('div');m.className='mo';m.innerHTML=`<div class="card" role="dialog">${h}<div><button class="btn ${red?'red':'gold'}" id="mk">${okTxt}</button><button class="btn" id="mc">Cancelar</button></div></div>`;document.body.appendChild(m);m.querySelector('#mc').onclick=()=>m.remove();m.querySelector('#mk').onclick=async()=>{if((await ok(m))!==false)m.remove()}}

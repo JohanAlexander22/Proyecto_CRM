@@ -1,0 +1,13 @@
+/* Estructura: barra superior, encabezado de página, contenedor y rejillas. */
+.top{background:var(--dark);color:#e9dfcc;display:flex;align-items:center;gap:28px;padding:10px 5vw;flex-wrap:wrap}
+.top .logo{font-size:30px;font-style:italic;color:var(--gl);cursor:pointer;line-height:1}
+.logo small{display:block;font:11px Lato;letter-spacing:.35em;text-align:center;color:#b9ac92;font-style:normal;margin-top:2px}
+.top nav{display:flex;gap:22px;flex:1;flex-wrap:wrap}
+.top nav a{padding:6px 0;border-bottom:2px solid transparent;text-decoration:none;font-size:14px}
+.top nav a.on,.top nav a:hover{border-color:var(--gl);color:#fff}
+.who{font-size:13px;color:#b9ac92;display:flex;gap:14px;align-items:center}
+.band{background:linear-gradient(var(--gold),color-mix(in srgb,var(--gold),#000 24%));color:#fff;text-align:center;padding:26px 5vw}
+.band h1{font:700 18px Lato;letter-spacing:.3em;text-transform:uppercase}
+main.w{max-width:1180px;margin:0 auto;padding:28px 5vw 60px}
+.tb{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:20px}.tb .sp{flex:1}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;margin-bottom:18px}

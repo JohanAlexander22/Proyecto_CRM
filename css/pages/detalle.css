@@ -1,0 +1,4 @@
+/* Detalle del cliente. */
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.kv span{display:block;font-size:12px;color:var(--mut)}
+.nx{font:500 36px 'Playfair Display',serif;color:var(--gold)}
+.tl{border-left:3px solid var(--gold);padding-left:16px}.tl div{margin-bottom:16px}.tl small{color:var(--mut)}

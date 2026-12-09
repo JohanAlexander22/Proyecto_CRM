@@ -1,0 +1,4 @@
+/* Panel principal: tarjetas de cifras. */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-bottom:20px}
+.stat{background:var(--tile);border:1px solid var(--line);padding:16px;cursor:pointer;text-align:center}
+.stat b{display:block;font:500 38px 'Playfair Display',serif;color:var(--gold)}.stat span{font-size:13px;color:var(--mut)}

@@ -1,0 +1,5 @@
+/* Pantallas de acceso. */
+.lg{min-height:100vh;display:grid;place-items:center;background:var(--dark);padding:20px}
+.lc{background:var(--card);width:100%;max-width:400px;padding:34px 30px;border-top:4px solid var(--gold)}
+.lc .logo{text-align:center;font-size:44px;font-style:italic;color:var(--gold);margin-bottom:6px}.lc .logo small{color:var(--mut)}
+.mu{text-align:center;color:var(--mut);margin:14px 0 20px}.hint{font-size:12px;color:var(--mut);text-align:center;margin:16px 0 0}.lc .btn{width:100%}

@@ -1,0 +1,8 @@
+/* Base: variables de color (claro y oscuro), reinicio y tipografía. */
+:root{--ink:#26231f;--bg:#e9e0d0;--card:#f8f4ec;--tile:#eee5d5;--gold:#a98846;--gl:#d9bd84;--line:#d6c9b2;--dark:#2a2825;--red:#9c2f2f;--mut:#756b5a;--ok:#4d6b3c;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#efe8da;--bg:#1d1b19;--card:#2a2825;--tile:#35312b;--line:#463f35;--mut:#aa9f8b;--red:#e08a8a;--ok:#9fc58a;color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Lato,system-ui,sans-serif}
+h1,h2,h3,.logo{font-family:'Playfair Display',Georgia,serif;font-weight:500;margin:0}
+a{color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}

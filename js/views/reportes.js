@@ -1,0 +1,9 @@
+/* Reportes. */
+function vReportes(){const inR=d=>d>=rg.d&&d<=rg.h,C=DB.clients,I=DB.inter.filter(i=>inR(i.fecha.slice(0,10))),bar=(l,v,m)=>`<div class="bar"><span>${l}</span><i style="width:${m?v/m*100:0}%"></i><b>${v}</b></div>`,ce=ES.map(e=>[e,C.filter(c=>c.estado===e).length]),ct=TI.map(t=>[t,I.filter(i=>i.tipo===t).length]),old=iso(-30);
+ const sc=C.filter(c=>c.estado!=='Inactivo'&&(lastC(c.id)||c.fecha).slice(0,10)<old);
+ return['Reportes',`<div class="tb"><label style="margin:0">Desde<input type="date" id="rd" value="${rg.d}"></label><label style="margin:0">Hasta<input type="date" id="rh" value="${rg.h}"></label><button class="btn gold" id="ra" style="align-self:end">Actualizar</button></div>
+<div class="g2"><section class="card"><h2>Clientes por estado</h2>${ce.map(x=>bar(x[0],x[1],Math.max(...ce.map(y=>y[1])))).join('')}</section>
+<section class="card"><h2>Clientes nuevos en el período</h2><div class="nx">${C.filter(c=>inR(c.fecha)).length}</div><p class="mu2">${fd(rg.d)} al ${fd(rg.h)}</p></section>
+<section class="card"><h2>Interacciones por tipo</h2>${ct.map(x=>bar(x[0],x[1],Math.max(...ct.map(y=>y[1])))).join('')}</section></div>
+<div class="g2"><section class="card"><h2>Interacciones por usuario</h2><table><tr><th>Usuario<th>Interacciones</tr>${DB.users.filter(u=>I.some(i=>i.uid===u.id)).map(u=>`<tr><td>${E(u.nombre)}<td>${I.filter(i=>i.uid===u.id).length}</tr>`).join('')||'<tr><td colspan=2>Sin datos en el período</tr>'}</table></section>
+<section class="card"><h2>Clientes sin contacto reciente</h2><p class="mu2">Más de 30 días sin interacción.</p><table><tr><th>Cliente<th>Último contacto<th></tr>${sc.map(c=>`<tr><td>${E(c.nombre)}<td>${fd(lastC(c.id))}<td><a data-go="detalle" data-id="${c.id}">Ver</a></tr>`).join('')||'<tr><td colspan=3>Todos tienen contacto reciente</tr>'}</table></section></div>`,()=>{$('#ra').onclick=()=>{rg={d:$('#rd').value||iso(-30),h:$('#rh').value||iso()};render()}}]}

@@ -1,0 +1,7 @@
+/* Listado de clientes: tarjetas. */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:22px}
+.cl{display:flex;flex-direction:column}
+.tile{position:relative;aspect-ratio:4/3;background:var(--tile);display:grid;place-items:center;cursor:pointer;font:italic 600 64px 'Playfair Display',serif;color:var(--gold)}
+.tile em{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);background:rgba(248,244,236,.82);color:#555;text-align:center;font:700 13px Lato;letter-spacing:.12em;padding:10px;text-transform:uppercase}
+.cl h3{font:700 14px Lato;margin:10px 0 2px}.cl p{margin:0;font-size:13px;color:var(--mut)}.cl .ac{margin-top:8px;display:flex;gap:6px;flex-wrap:wrap}
+@media(prefers-reduced-motion:no-preference){.tile{transition:background .2s}.tile:hover{background:#e4d8c2}}
